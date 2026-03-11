@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Viewer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h1>Learning Viewer</h1>
+          <input id="filter-input" type="search" placeholder="Filter docs" />
+        </div>
+        <nav id="file-list" class="file-list"></nav>
+      </aside>
+      <main class="reader">
+        <div id="status" class="status">Loading documents...</div>
+        <article id="content" class="content"></article>
+      </main>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+  </html>
