@@ -1,17 +1,17 @@
 # mdviewer
 
-A tiny markdown reader for local docs that would rather be clicked than hunted down in a folder tree.
+I love reading AI-generated slop. It deserves a cozy reader.
 
-`mdviewer` is a small Node app that scans a markdown directory, serves a sidebar of files, and renders them in a clean split-view reader in the browser.
+`mdviewer` is a tiny Node app for turning a folder of markdown into a simple, pleasant browser reading experience. Point it at your notes, half-finished AI ramblings, strategy docs, or cursed experiments and it gives them a sidebar, a filter box, and a nicer place to exist.
 
-## What It Does
+## Features
 
-- Lists markdown files and keeps them sorted
+- Lists markdown files in a clean sidebar
 - Filters files as you type
-- Renders headings, lists, inline code, emphasis, and fenced code blocks
-- Opens in a simple browser UI without pulling in a frontend framework
+- Renders headings, lists, emphasis, inline code, and fenced code blocks
+- Keeps the stack tiny: plain Node, plain browser JS, no framework drama
 
-## Quick Start
+## Run It
 
 ```bash
 npm install
@@ -20,20 +20,14 @@ npm start
 
 Then open the local URL printed by the server, usually `http://127.0.0.1:3838`.
 
-## Tests
+## Project Shape
 
-```bash
-npm test
-```
+- `server.mjs` runs the HTTP server and markdown API
+- `public/` holds the browser UI
+- `server.test.mjs` contains the test coverage
 
-## How It Works
+By default, the app reads markdown files from a sibling `learning/` directory. This repo is the reader, not the pile of documents.
 
-- `server.mjs` serves the API and static files
-- `public/` contains the browser UI
-- `server.test.mjs` covers the markdown listing, rendering, and server behavior
+## Closing Argument
 
-One important detail: this repo is the viewer code. By default, the app reads markdown files from a sibling `learning/` directory, so your notes live outside this repo unless you choose to add them.
-
-## Why It Exists
-
-Because sometimes a pile of `.md` files deserves better than twenty open tabs and a vague memory of which one had the useful bit.
+If a machine is going to generate a mountain of words, the least we can do is give the mountain a decent reading chair.
